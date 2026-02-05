@@ -1,5 +1,5 @@
 # 💫 About Me:
-# 👨‍💻 Hi, I'm Tsingten<br><br>> **Building games by day, breaking binaries by night.**<br><br>* **🎮 Currently:** Software Engineer at an Indie Game Studio, coding my own game.<br>* **🛡️ Interests:** Reverse Engineering, Malware Analysis, and Low-level Security.<br>* **🛠️ Tech Stack:** C++, C#, Assembly, Python, and a bit of game engine magic.<br>---<br>### 🔍 Find me on:<br>[Blog / Website] | [Twitter/X] | [LinkedIn]<br><br>"If you can't reverse it, you don't really own it."
+# 👨‍💻 Hi, I'm Tsingten<br><br>> Building games by day, breaking binaries by night.<br><br>* **🎮 Currently:** Software Engineer at an Indie Game Studio, coding my own game.<br>* **🛡️ Interests:** Reverse Engineering, Malware Analysis, and Low-level Security.<br>* **🛠️ Tech Stack:** C++, C#, Assembly, Python, and a bit of game engine magic.<br>---<br>### 🔍 Find me on:<br>[Blog / Website] | [Twitter/X] | [LinkedIn]<br><br>"If you can't reverse it, you don't really own it."
 
 
 ## 🌐 Socials:
